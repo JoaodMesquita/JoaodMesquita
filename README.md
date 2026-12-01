@@ -27,7 +27,7 @@ Here are some of my 42 projects:
 
 ## 🛠️ Skills
 
-- C programming
+- C, C++, Ruby, Javascript programming
 - Data structures & algorithms
 - Unix/Linux system programming
 - Git & GitHub
